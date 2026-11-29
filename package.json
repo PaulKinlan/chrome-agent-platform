@@ -65,20 +65,20 @@
     "test:kat": "npm run build && deno run -A scripts/kat-runner.ts"
   },
   "dependencies": {
-    "@ai-sdk/anthropic": "^4.0.45",
-    "@ai-sdk/google": "^4.0.44",
-    "@ai-sdk/openai": "^4.0.42",
-    "@ai-sdk/openai-compatible": "^3.0.30",
+    "@ai-sdk/anthropic": "^4.0.110",
+    "@ai-sdk/google": "^4.0.128",
+    "@ai-sdk/openai": "^4.0.125",
+    "@ai-sdk/openai-compatible": "^3.0.96",
     "agent-do": "^0.7.0",
     "diff": "^9.0.0",
-    "ai": "^7.0.66",
-    "zod": "^3.24.0",
+    "ai": "^7.0.183",
+    "zod": "^4.6.7",
     "@modelcontextprotocol/sdk": "1.32.2"
   },
   "devDependencies": {
-    "@types/node": "^24.13.3",
-    "acorn": "^8.18.0",
-    "esbuild": "^0.25.0",
-    "fake-indexeddb": "^6.2.5"
+    "@types/node": "^26.6.11",
+    "acorn": "^8.19.0",
+    "esbuild": "^0.28.2",
+    "fake-indexeddb": "^6.2.8"
   }
 }
